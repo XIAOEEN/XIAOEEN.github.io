@@ -149,6 +149,21 @@ h1:before, .anchor:before {
     vertical-align: baseline;
 }
 
+.publication-list {
+    border-top: 1px #efefef solid;
+    margin-top: 0.5em;
+}
+
+.publication-list-item {
+    border-bottom: 1px #efefef solid;
+    padding: 0.75em 0;
+    line-height: 1.6;
+}
+
+.publication-list-item a {
+    color: $link-color;
+}
+
 .service-badge {
     display: inline-block;
     margin-bottom: .35em;

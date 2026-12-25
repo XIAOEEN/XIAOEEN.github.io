@@ -79,24 +79,26 @@ RACE distinguishes human text polished by an LLM from LLM-generated text polishe
 </div>
 </div>
 
-<div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">NeurIPS 2025</div><img src="{{ '/images/publications/SCM.svg' | relative_url }}" alt="Streaming Content Monitor illustration" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**[From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring](https://streaming-content-monitor.github.io/)**
-
-<strong>Yang Li, Qiang Sheng, <u>Yehan Yang</u>, Xueyao Zhang, Juan Cao</strong> <br>
-
-A streaming content monitoring system that reaches full-text-level safety performance after observing an average of only **18% of output tokens**, using the 29K-sample FineHarm dataset.
-</div>
+<div class="publication-list">
+<div class="publication-list-item">
+<span class="publication-badge">NeurIPS 2025</span>
+<a href="https://streaming-content-monitor.github.io/">From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring</a><br>
+<strong>Yang Li, Qiang Sheng, <u>Yehan Yang</u>, Xueyao Zhang, Juan Cao</strong>
 </div>
 
-- <span class="publication-badge">arXiv 2026</span> [PhantomHunter: Detecting Unseen Privately-Tuned LLM-Generated Text via Family-Aware Learning]({{ '/assets/papers/phantomhunter.pdf' | relative_url }})<br>
-  <strong><u>Yehan Yang</u><sup>*</sup>, Yuhui Shi<sup>*</sup>, Qiang Sheng, Hao Mi, Beizhe Hu, Chaoxi Xu, and Juan Cao</strong>
+<div class="publication-list-item">
+<span class="publication-badge">arXiv 2026</span>
+<a href="{{ '/assets/papers/phantomhunter.pdf' | relative_url }}">PhantomHunter: Detecting Unseen Privately-Tuned LLM-Generated Text via Family-Aware Learning</a><br>
+<strong><u>Yehan Yang</u><sup>*</sup>, Yuhui Shi<sup>*</sup>, Qiang Sheng, Hao Mi, Beizhe Hu, Chaoxi Xu, and Juan Cao</strong>
+</div>
 
-- <span class="publication-badge">arXiv 2025</span> [JingFang: A Traditional Chinese Medicine Large Language Model of Expert-Level Medical Diagnosis and Syndrome Differentiation-Based Treatment](https://arxiv.org/abs/2502.04345)<br>
-  <strong><u>Yehan Yang</u><sup>*</sup>, Tianhao Ma<sup>*</sup>, Ruotai Li, Xinhan Zheng, Guodong Shana</strong><br>
-  <small><sup>*</sup> Equal contribution.</small>
+<div class="publication-list-item">
+<span class="publication-badge">arXiv 2025</span>
+<a href="https://arxiv.org/abs/2502.04345">JingFang: A Traditional Chinese Medicine Large Language Model of Expert-Level Medical Diagnosis and Syndrome Differentiation-Based Treatment</a><br>
+<strong><u>Yehan Yang</u><sup>*</sup>, Tianhao Ma<sup>*</sup>, Ruotai Li, Xinhan Zheng, Guodong Shana</strong><br>
+<small><sup>*</sup> Equal contribution.</small>
+</div>
+</div>
 
 # 🎖 Honors and Awards
 - *2026-07*, ACL 2026 Outstanding Paper Award, Association for Computational Linguistics.
