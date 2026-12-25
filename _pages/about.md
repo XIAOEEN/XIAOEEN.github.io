@@ -18,6 +18,7 @@ I am a Ph.D. student at the Media Synthesis and Forensics Lab (formerly known as
 
 
 # 🔥 News
+-  *2026.12*: 🎉 Our new work, [**Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention**](https://arxiv.org/pdf/2612.29156), was accepted to ICLR 2027. In collaboration with the ERNIE Team, this work addresses efficient and stable training for large language models. We hope Decay and Erase become standard building blocks for foundation models.
 -  *2026.08*:  🎉 One Co-author Paper, [**Deconstructing Off-Policy Ratios: Entropy-Scaled Trust Regions for Asynchronous Reinforcement Learning**](https://arxiv.org/pdf/2607.22186), is now available.
 -  *2026.07*: 🏆 One co-author paper [**Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection**](https://race.yang-li.cn/) received an ACL 2026 <span class="award-highlight">Outstanding Paper Award</span> and was also selected as an <span class="award-highlight">SAC Highlight</span>.
 -  *2026.06*: 🎉 Our new work, [**Autonomy-of-Heads: Data-Free Sparse Attention from Frozen Query-Key Geometry**](https://undground.fun/aoh/), is now available. Developed in collaboration with Baidu’s ERNIE pre-training team, it is open for the community to explore, try, and use.
@@ -26,6 +27,18 @@ I am a Ph.D. student at the Media Synthesis and Forensics Lab (formerly known as
 - *2025.06*: 🎉 [**PhantomHunter: Detecting Unseen Privately-Tuned LLM-Generated Text via Family-Aware Learning**]({{ '/assets/papers/phantomhunter.pdf' | relative_url }}) is now available.
 
 # 📝 Publications 
+
+<div class='paper-box'>
+<div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src="{{ '/images/publications/GDHC.png' | relative_url }}" alt="Gated Delta Hyper-Connections architecture figure" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention](https://arxiv.org/pdf/2612.29156)**
+
+**Junyuan Shang, Zhuangfei Hu, <u>Yehan Yang</u>, Yinqi Yang, Shuohuan Wang, Dianhai Yu, Yongqi Zhang**<br>
+
+In collaboration with the ERNIE Team, we propose Gated Delta Hyper-Connections, which add explicit retention control to multi-stream residual architectures through global decay and write-aligned erasure. The method addresses efficient and stable training for large language models and supports Decay and Erase as standard building blocks for foundation models.
+</div>
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src="{{ '/images/publications/AoH.svg' | relative_url }}" alt="Autonomy-of-Heads attention head visualization" width="100%"></div></div>

@@ -402,6 +402,16 @@
   }
 }
 
+.x-social-mark {
+  display: inline-block;
+  width: $fa-fw-width;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95em;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
 /*
    Mobile profile layout
    Keep the identity row separate from the social links so the avatar has
