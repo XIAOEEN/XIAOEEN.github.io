@@ -96,6 +96,11 @@
 
 }
 
+.paper-box-gdhc .paper-box-image img {
+    aspect-ratio: auto;
+    height: auto;
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 

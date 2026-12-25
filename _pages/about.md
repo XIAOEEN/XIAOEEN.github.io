@@ -28,7 +28,7 @@ I am a Ph.D. student at the Media Synthesis and Forensics Lab (formerly known as
 
 # 📝 Publications 
 
-<div class='paper-box'>
+<div class='paper-box paper-box-gdhc'>
 <div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src="{{ '/images/publications/GDHC.png' | relative_url }}" alt="Gated Delta Hyper-Connections architecture figure" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
